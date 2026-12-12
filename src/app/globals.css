@@ -2,6 +2,8 @@
 @import "@mantine/notifications/styles.css";
 
 :root {
+  --font-dm-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-playfair: "Playfair Display", Georgia, serif;
   --ku-bg-primary: #F8F5F0;
   --ku-bg-secondary: #FFFFFF;
   --ku-bg-subtle: #F2ECE3;
